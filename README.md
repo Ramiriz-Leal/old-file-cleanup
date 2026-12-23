@@ -12,4 +12,3 @@ It looks for files in the shared directory and deletes them according to the num
 
 - [GitHub](https://github.com/Ramiriz-Leal?tab=repositories)
 - [Linkedin](https://www.linkedin.com/in/ramiriz-leal/)
-- [Instagram](https://instagram.com/ramiriz.js?igshid=MjEwN2IyYWYwYw==)
